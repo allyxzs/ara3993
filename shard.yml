@@ -1,0 +1,10 @@
+name: ara3993
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Wealth Diary — financial diary of family wealth & inheritance with timeline, milestones and monthly retrospective (ARA 3993, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3993:
+    main: src/main.cr
